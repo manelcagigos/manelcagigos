@@ -1,53 +1,48 @@
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css">          
-
 # 👨‍💻 Manel Cagigós - ScUaZe
 
-**`Not specified`**
+**`Final-year Cybersecurity student @ Howest` · `Penetration testing & application security`**
 
-I have currently finished a higher degree related to the development of multiplatform applications, I am still learning and searching for what I like most about programming.
-You can reach me by my LinkedIn profile, here, [LinkedIn Profile](https://www.linkedin.com/in/manel-cagig%C3%B3s/).
+- 🔭 Pentest intern at **Pionira** (Feb–May 2027)
+- 🛡️ Part of a three-person team running a security assessment for **Actief IT**
+- ⚖️ Heading toward the legal side of security
+- 📫 [LinkedIn](https://www.linkedin.com/in/manel-cagig%C3%B3s/)<!-- · 🌐 [Portfolio](https://manelcagigos.github.io/portfolio/) (un-comment when the site is online) -->
 
-![GIF](https://github.com/manelcagigos/manelcagigos/blob/main/mario_programming.gif)
+I'm in my last year of the Bachelor of Cybersecurity at Howest (Bruges, Belgium), graduating in June 2027. Before that I was a Flutter developer, so I know how software gets built under deadlines, and that's a big part of how I look for where it breaks.
+
+<img src="setup.jpg" alt="Illustration: someone in a hoodie lying in front of four monitors full of code" width="100%" />
 
 ---
 
+### 🔐 Security
+
+`Burp Suite` · `Nmap` · `Metasploit` · `Wireshark` · `Kali Linux` · `Autopsy` · `Active Directory` · `Microsoft 365 security`
+
 ### 💾 Languages and Tools
 
-<img align="left" alt="Flutter" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" />
-<img align="left" alt="Dart" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-plain-wordmark.svg" />
-<img align="left" alt="CSharp" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" />
-<img align="left" alt="Java" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" />
-<img align="left" alt="Trello" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/trello/trello-plain.svg" />
-<img align="left" alt=".NET" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" />
-<img align="left" alt="AndroidStudio" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" />
-<img align="left" alt="VisualStudio" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" />
-<img align="left" alt="VSCODE" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" />
-<!–img align="left" alt="OPENSUSE" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opensuse/opensuse-original-wordmark.svg"–>
-<!–img align="left" alt="DEBIAN" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/debian/debian-original.svg"–>
-<img align="left" alt="LinkedIn" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" />
-<img align="left" alt="GitHub" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" />
-<img align="left" alt="MicrosoftSQLServer" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain-wordmark.svg" />
-<!–img align="left" alt="WORDPRESS" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/wordpress/wordpress-original.svg"–>
-
-<br><br/>
-
-<a>
-  <img height=200 align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=manelcagigos&layout=compact&langs_count=8&card_width=320&theme=algolia" />
-</a>
-
-#
-
-### 📊 Stats
-
-![Manel's GitHub stats](https://github-readme-stats.vercel.app/api?username=manelcagigos&show_icons=true&theme=algolia)
-
-# 
+<p align="left">
+  <img alt="Linux" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" />&nbsp;
+  <img alt="Windows" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/windows8/windows8-original.svg" />&nbsp;
+  <img alt="Bash" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" />&nbsp;
+  <img alt="Flutter" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" />&nbsp;
+  <img alt="Dart" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" />&nbsp;
+  <img alt="C#" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" />&nbsp;
+  <img alt=".NET" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" />&nbsp;
+  <img alt="Java" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" />&nbsp;
+  <img alt="SQL Server" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-original.svg" />&nbsp;
+  <img alt="Git" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />&nbsp;
+  <img alt="VS Code" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" />
+</p>
 
 <details>
    <summary><h3>💻 Manel's Coding Journey</h3></summary>
-   I started coding when I was 15 years old, I did my high school final project about a automaton robot that follows a circuit made with black lines.
-   It was a robot made by me using an arduino and programming it in C languague.
-   Then I started an intermediate education cycle in microcomputer systems and networks (education cycles are a common type of study in Spain), it was a two years period of time in which I learned everything about hardware and software mostly.
-   Then when I completed this two years course I started a higher degree education cycle in multiplatform application development, and in this cycle is where I started programming software just like in the real job world, mainly focused on .NET programming with Visual Studio and using Microsoft SQL Server for the database on the projects (You can find related information about this higher degree education cycle that I did here: "<a href="https://github.com/manelcagigos/Higher-degree-studies-projects/tree/main" target="_blank">Studies Information</a>", and to see what type of skills I learned in this four year studies you can see my LinkedIn profile).
-</details>
 
+I started coding when I was 15. My high school final project was a robot that follows a circuit of black lines, which I built myself with an Arduino and programmed in C.
+
+Then I did an intermediate vocational course in microcomputer systems and networks in Barcelona (a common type of study in Spain): two years of hardware, operating systems and networks.
+
+After that came the higher vocational degree in multiplatform application development, where I started building software like in a real job, mainly .NET with Visual Studio and Microsoft SQL Server. You can find my projects from that degree here: <a href="https://github.com/manelcagigos/Higher-degree-studies-projects/tree/main" target="_blank">Studies Information</a>.
+
+Then I worked as a full-stack Flutter developer at Nexa Agency in Barcelona, where I built a complete app on my own for a police academy client, backend and API included.
+
+Building things made me curious about how they break, so I moved to Belgium to study cybersecurity at Howest. Now I test applications and networks, and I'm heading toward the legal side of security.
+</details>
